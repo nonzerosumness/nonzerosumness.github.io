@@ -1,0 +1,18 @@
+{
+    "applinks": {
+        "details": [{
+            "appIDs": ["SJLK5L7PS9.com.nonzerosumness.X"],
+            "components": [{
+                "/": "/note/open/*",
+                "comment": "Matches any URL whose path starts with /note/open/*"
+            }]
+        },
+        {
+            "appIDs": ["SJLK5L7PS9.com.nonzerosumness.HeartWidget"],
+            "components": [{
+                "/": "/heart-widget/open/*",
+                "comment": "Matches any URL whose path starts with /heart-widget/open/*"
+            }]
+        }]
+    }
+}
